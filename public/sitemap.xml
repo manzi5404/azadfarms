@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://azadfarms.example/</loc></url>
+  <url><loc>https://azadfarms.example/catalogue</loc></url>
+  <url><loc>https://azadfarms.example/order</loc></url>
+  <url><loc>https://azadfarms.example/availability</loc></url>
+  <url><loc>https://azadfarms.example/our-story</loc></url>
+  <url><loc>https://azadfarms.example/standards</loc></url>
+  <url><loc>https://azadfarms.example/delivery</loc></url>
+  <url><loc>https://azadfarms.example/contact</loc></url>
+</urlset>
